@@ -2,7 +2,7 @@
 // Ubah nilai di sini saja; tidak perlu menyentuh file lain.
 window.REKAP_CONFIG = {
   // Nama produk (masih placeholder, boleh diganti)
-  APP_NAME: 'Rekap PO',
+  APP_NAME: 'Amajing Rekap PO',
 
   // URL Web App Apps Script (lihat PANDUAN-TES.md langkah 1).
   // Kosong = mode uji lokal: pendaftar hanya disimpan di browser ini.

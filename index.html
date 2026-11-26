@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rekap PO — Chat Order WA Jadi Rekap Rapi</title>
+  <meta name="description" content="Tempel chat order WhatsApp, langsung jadi daftar pesanan, rekap produksi, dan tagihan per pembeli. Untuk penjual PO rumahan. Dari Amajing Labs.">
+  <meta property="og:title" content="Rekap PO — Chat order numpuk? Tempel, langsung jadi rekap.">
+  <meta property="og:description" content="Daftar pesanan, total produksi, dan tagihan per pembeli dalam hitungan detik.">
+  <meta name="theme-color" content="#0f5d4a">
+  <link rel="icon" href="brand/amajing-labs-ikon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a href="#" class="brand"><span class="brand-mark">📋</span><span data-app-name>Rekap PO</span></a>
+    <button class="btn btn-sm" data-cta="nav">Daftar early-bird</button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Untuk penjual PO rumahan</p>
+        <h1>Chat order numpuk?<br><span class="hl">Tempel, langsung jadi rekap.</span></h1>
+        <p class="lead">Salin chat order dari WhatsApp, tempel di sini. Dalam hitungan detik keluar <b>daftar pesanan per pembeli</b>, <b>total yang harus diproduksi</b>, dan <b>tagihan siap kirim</b>. Pembeli tetap order lewat chat seperti biasa.</p>
+        <div class="hero-cta">
+          <a href="#demo" class="btn btn-ghost">▶ Coba demo gratis</a>
+          <button class="btn" data-cta="hero">Ambil harga early-bird</button>
+        </div>
+        <p class="micro">Tanpa install dari Play Store · Bisa di HP · Data pesanan tetap di HP-mu</p>
+      </div>
+
+      <div class="phone" aria-hidden="true">
+        <div class="phone-bar">Grup PO Kue Lebaran 🍪</div>
+        <div class="bubbles">
+          <div class="bb">kak brownies 2 sama nastar 1 ya</div>
+          <div class="bb">aku kastengel 3 toples, kirim ke sawojajar</div>
+          <div class="bb">nastar 2 kak, udah tf ya 🙏</div>
+          <div class="bb">eh brownies nya jadi 3 deh</div>
+          <div class="bb">putri salju 1, ambil sendiri</div>
+        </div>
+        <div class="arrow">⬇ 5 detik</div>
+        <div class="mini-rekap">
+          <div class="mr-row"><span>Brownies</span><b>3</b></div>
+          <div class="mr-row"><span>Nastar</span><b>3</b></div>
+          <div class="mr-row"><span>Kastengel</span><b>3</b></div>
+          <div class="mr-row"><span>Putri salju</span><b>1</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAIN -->
+  <section class="pain">
+    <div class="wrap">
+      <h2>Kenal rasanya?</h2>
+      <div class="pain-grid">
+        <div class="card"><span class="emo">😵</span><h3>Scroll ratusan chat</h3><p>Salin satu per satu ke buku atau Excel sampai tengah malam.</p></div>
+        <div class="card"><span class="emo">🧮</span><h3>Salah hitung</h3><p>Order kelewat, tercatat dobel, adonan kurang di hari H.</p></div>
+        <div class="card"><span class="emo">💸</span><h3>Lupa siapa yang sudah bayar</h3><p>Bolak-balik cek mutasi dan bukti transfer di chat.</p></div>
+        <div class="card"><span class="emo">🙈</span><h3>Pembeli malas isi form</h3><p>Disuruh isi Google Form, malah batal order.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEMO -->
+  <section class="demo" id="demo">
+    <div class="wrap">
+      <h2>Coba sekarang, langsung di sini</h2>
+      <p class="sub">Contoh chat sudah diisi. Tekan <b>Rekap sekarang</b>, atau ganti dengan chat order milikmu sendiri. Isi chat tidak dikirim ke mana pun.</p>
+
+      <div class="demo-grid">
+        <div class="panel">
+          <label for="chatIn" class="lbl">1. Tempel chat order</label>
+          <textarea id="chatIn" rows="14" spellcheck="false"></textarea>
+          <details class="prod-box">
+            <summary>2. Daftar produk &amp; harga <span class="muted">(boleh diubah)</span></summary>
+            <p class="hint">Satu produk per baris: <code>Nama = harga, nama lain, nama lain</code></p>
+            <textarea id="prodIn" rows="5" spellcheck="false"></textarea>
+            <label class="lbl-inline">Nama kamu di chat (pesanmu diabaikan): <input id="sellerIn" value="Dapur Bunda"></label>
+          </details>
+          <div class="row-btn">
+            <button class="btn" id="runBtn">⚡ Rekap sekarang</button>
+            <button class="btn btn-ghost btn-sm" id="clearBtn">Kosongkan</button>
+          </div>
+        </div>
+
+        <div class="panel out" id="out">
+          <div class="empty">Hasil rekap akan muncul di sini.</div>
+        </div>
+      </div>
+      <p class="note">Demo ini memakai pola sederhana. Versi aplikasi memakai AI sehingga bisa membaca chat yang jauh lebih berantakan, voice note yang sudah diketik, dan format bebas.</p>
+    </div>
+  </section>
+
+  <!-- FITUR -->
+  <section class="feat">
+    <div class="wrap">
+      <h2>Yang kamu dapat di aplikasi lengkap</h2>
+      <div class="feat-grid">
+        <div class="card"><span class="emo">🤖</span><h3>AI baca chat apa adanya</h3><p>Typo, singkatan, "yg kmrn tambah 1 ya" tetap terbaca.</p></div>
+        <div class="card"><span class="emo">🧾</span><h3>Rekap produksi + belanja bahan</h3><p>Total per produk sekaligus perkiraan bahan yang perlu dibeli.</p></div>
+        <div class="card"><span class="emo">📲</span><h3>Tagihan satu klik</h3><p>Rincian + nomor rekening/QRIS terkirim ke WA tiap pembeli.</p></div>
+        <div class="card"><span class="emo">✅</span><h3>Status lunas &amp; kirim</h3><p>Centang yang sudah bayar, sudah dikirim, atau diambil.</p></div>
+        <div class="card"><span class="emo">🏷️</span><h3>Label pengiriman</h3><p>Cetak label nama, alamat, dan isi pesanan untuk kurir.</p></div>
+        <div class="card"><span class="emo">📊</span><h3>Riwayat tiap PO</h3><p>Bandingkan omzet dan produk terlaris antar periode PO.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANDINGKAN -->
+  <section class="compare">
+    <div class="wrap">
+      <h2>Kenapa bukan cara lain?</h2>
+      <div class="table-wrap">
+        <table class="cmp">
+          <thead><tr><th></th><th>Catat manual</th><th>Form order</th><th>Aplikasi kasir</th><th class="us" data-app-name>Rekap PO</th></tr></thead>
+          <tbody>
+            <tr><td>Pembeli tetap order lewat chat</td><td>✅</td><td>❌</td><td>➖</td><td class="us">✅</td></tr>
+            <tr><td>Rekap otomatis</td><td>❌</td><td>✅</td><td>✅</td><td class="us">✅</td></tr>
+            <tr><td>Total produksi per produk</td><td>❌</td><td>➖</td><td>➖</td><td class="us">✅</td></tr>
+            <tr><td>Tagihan ke WA per pembeli</td><td>❌</td><td>➖</td><td>➖</td><td class="us">✅</td></tr>
+            <tr><td>Biaya per bulan</td><td>Gratis, tapi makan waktu</td><td>Bervariasi</td><td>±Rp50–300 rb</td><td class="us"><b data-price="monthly">Rp29 rb</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- HARGA -->
+  <section class="price" id="harga">
+    <div class="wrap">
+      <h2>Harga</h2>
+      <p class="sub">Aplikasi lengkap sedang disiapkan. Daftar sekarang untuk mengunci harga early-bird. <b>Belum ada pembayaran apa pun.</b></p>
+      <div class="price-grid">
+        <div class="pcard">
+          <h3>Gratis</h3>
+          <div class="amt">Rp0</div>
+          <ul><li>Maks. <span data-free-limit>20</span> order per PO</li><li>Rekap pesanan &amp; produksi</li><li>Tagihan ke WA</li></ul>
+          <button class="btn btn-ghost" data-cta="gratis">Kabari saya</button>
+        </div>
+        <div class="pcard best">
+          <span class="badge">Early-bird · <span data-slots>100</span> slot</span>
+          <h3>Pro Tahunan</h3>
+          <div class="amt"><span data-price="early">Rp49 rb</span><small>/tahun</small></div>
+          <div class="strike">Normal <span data-price="yearly-normal">Rp348 rb</span>/tahun</div>
+          <ul><li>Order tanpa batas</li><li>AI baca chat berantakan</li><li>Belanja bahan &amp; label kirim</li><li>Riwayat semua PO</li></ul>
+          <button class="btn" data-cta="early">Kunci harga early-bird</button>
+        </div>
+        <div class="pcard">
+          <h3>Pro Bulanan</h3>
+          <div class="amt"><span data-price="monthly">Rp29 rb</span><small>/bulan</small></div>
+          <ul><li>Semua fitur Pro</li><li>Bisa berhenti kapan saja</li></ul>
+          <button class="btn btn-ghost" data-cta="bulanan">Daftar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="wrap narrow">
+      <h2>Pertanyaan umum</h2>
+      <details><summary>Apakah pembeli harus install sesuatu?</summary><p>Tidak. Pembeli tetap chat seperti biasa. Hanya kamu sebagai penjual yang memakai aplikasinya.</p></details>
+      <details><summary>Apakah chat saya disimpan di server?</summary><p>Tidak. Data pesanan disimpan di HP-mu. Untuk fitur AI, potongan chat dikirim sesaat ke layanan AI untuk dibaca, lalu tidak disimpan oleh kami.</p></details>
+      <details><summary>Bisa untuk jualan apa saja?</summary><p>Kue, katering, frozen food, jastip, preloved, hampers. Pokoknya yang terima order lewat chat dan butuh rekap.</p></details>
+      <details><summary>Kapan aplikasinya siap?</summary><p>Sedang dikerjakan. Pendaftar early-bird dikabari lebih dulu lewat WhatsApp dan bisa ikut mencoba versi awal.</p></details>
+      <details><summary>Kalau sudah daftar, apakah langsung bayar?</summary><p>Tidak. Daftar hanya untuk mengunci harga. Pembayaran baru diminta saat aplikasi siap, dan kamu bebas memutuskan saat itu.</p></details>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap narrow center">
+      <h2>PO berikutnya, rekap tinggal tempel.</h2>
+      <button class="btn btn-lg" data-cta="bawah">Daftar early-bird sekarang</button>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  Dibuat oleh<img class="logo-inline" src="brand/amajing-labs-logo-kecil.svg" alt="Amajing Labs">
+  <span class="dot">·</span>
+  <a href="https://forms.gle/fZAtNMCwKqhQhgpKA" target="_blank" rel="noopener">💬 Kirim masukan</a>
+  <span class="dot">·</span>
+  <a href="https://saweria.co/amajinglabs" target="_blank" rel="noopener">☕ Traktir kopi</a>
+</footer>
+
+<!-- Modal daftar -->
+<div class="modal-bg" id="modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="x" id="mClose" aria-label="Tutup">×</button>
+    <div id="mForm">
+      <h3 id="mTitle">Kunci harga early-bird</h3>
+      <p class="muted small">Aplikasi sedang disiapkan. Kami kabari lewat WhatsApp saat siap. <b>Tidak ada pembayaran sekarang.</b></p>
+      <form id="wlForm" novalidate>
+        <label>Nama<input name="nama" required autocomplete="name" maxlength="60"></label>
+        <label>No. WhatsApp<input name="wa" required inputmode="tel" autocomplete="tel" placeholder="08xxxxxxxxxx" maxlength="20"></label>
+        <label>Jualan apa?
+          <select name="jualan" required>
+            <option value="">Pilih…</option>
+            <option>Kue / snack</option><option>Katering / makanan</option><option>Frozen food</option>
+            <option>Jastip</option><option>Fashion / preloved</option><option>Hampers / parcel</option><option>Lainnya</option>
+          </select>
+        </label>
+        <label>Rata-rata order per PO
+          <select name="volume" required>
+            <option value="">Pilih…</option>
+            <option>Kurang dari 20</option><option>20–50</option><option>50–100</option><option>Lebih dari 100</option>
+          </select>
+        </label>
+        <label>Kota<input name="kota" maxlength="40" placeholder="cth. Malang"></label>
+        <label>Paket yang diminati
+          <select name="paket">
+            <option value="early">Pro Tahunan early-bird</option>
+            <option value="bulanan">Pro Bulanan</option>
+            <option value="gratis">Gratis</option>
+          </select>
+        </label>
+        <p class="err" id="wlErr" hidden></p>
+        <button class="btn btn-block" type="submit" id="wlBtn">Daftar</button>
+        <p class="micro center">Nomor WA hanya dipakai untuk mengabari soal aplikasi ini.</p>
+      </form>
+    </div>
+    <div id="mDone" hidden>
+      <div class="done-emo">🎉</div>
+      <h3>Kamu sudah masuk daftar!</h3>
+      <p>Harga early-bird terkunci untukmu. Kami kabari lewat WhatsApp begitu aplikasinya siap dicoba.</p>
+      <a class="btn btn-block" id="groupLink" href="#" target="_blank" rel="noopener" hidden>Gabung grup tester</a>
+      <button class="btn btn-ghost btn-block" id="mOk">Kembali</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

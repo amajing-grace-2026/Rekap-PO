@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Amajing Rekap PO">
+  <rect width="512" height="512" rx="112" fill="#0f5d4a"/>
+  <rect x="136" y="104" width="240" height="304" rx="28" fill="#fbf7f0"/>
+  <rect x="196" y="80" width="120" height="56" rx="20" fill="#f08a24"/>
+  <rect x="176" y="186" width="96" height="20" rx="10" fill="#0f5d4a"/>
+  <rect x="176" y="242" width="160" height="20" rx="10" fill="#0f5d4a" opacity=".55"/>
+  <rect x="176" y="298" width="128" height="20" rx="10" fill="#0f5d4a" opacity=".55"/>
+  <circle cx="352" cy="372" r="72" fill="#f08a24"/>
+  <path d="M318 372l24 24 46-50" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

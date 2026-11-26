@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Amajing Rekap PO</title>
+  <meta name="description" content="Rekap pesanan PO dari chat WhatsApp: daftar pesanan, total produksi, status bayar, dan tagihan.">
+  <meta name="theme-color" content="#0f5d4a">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="ikon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="ikon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Rekap PO">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="app.css">
+  <script src="config.js"></script>
+  <script src="parser.js"></script>
+</head>
+<body>
+  <header class="bar">
+    <button class="icon-btn" id="backBtn" aria-label="Kembali" hidden>‹</button>
+    <h1 id="barTitle">Rekap PO</h1>
+    <span class="plan-badge" id="planBadge">Gratis</span>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <nav class="tabs" id="tabs">
+    <a href="#/" data-tab="po"><span>📋</span>PO</a>
+    <a href="#/produk" data-tab="produk"><span>🧁</span>Produk</a>
+    <a href="#/setelan" data-tab="setelan"><span>⚙️</span>Setelan</a>
+  </nav>
+
+  <div class="sheet-bg" id="sheetBg" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+      <div class="sheet-head"><h2 id="sheetTitle"></h2><button class="icon-btn" id="sheetClose" aria-label="Tutup">×</button></div>
+      <div id="sheetBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
